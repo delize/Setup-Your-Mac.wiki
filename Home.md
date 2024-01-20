@@ -58,6 +58,22 @@ But Leslie didn’t stop there: Many variables — but not all — can be modifi
 </p>
 </details>
 
+
+# Getting Started
+
+Please use the navigation to the right to get started.
+
 # Resources
 
 Historical documentation is available at [https://snelson.us/sym](https://snelson.us/sym).
+
+# Contributors
+
+Thanks to all our [contributors](https://github.com/setup-your-mac/Setup-Your-Mac/blob/1.14.0/CONTRIBUTORS.md) and especially the `sym-devs` …
+
+> ## `sym-devs`
+> A special thanks to the following individuals who have been _**absolutely, positively indispensable**_ during the ongoing development of Setup Your Mac.
+>
+> Thank you, thank you, thank you: [Bart](https://github.com/bartreardon/), [Leslie](https://github.com/BIG-RAT), [Andrew](https://github.com/drtaru/), [Rob](https://github.com/robjschroeder/) and [Andrew](https://github.com/TechTrekkie/).
+
+([Learn how you can contribute](https://github.com/setup-your-mac/Setup-Your-Mac/blob/1.14.0/CONTRIBUTING.md#how-you-can-contribute).)
