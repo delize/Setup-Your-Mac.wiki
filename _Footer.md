@@ -1,0 +1,1 @@
+[#setup-your-mac](https://slack.com/app_redirect?channel=C04FRRN3281) | [Bug Report • Feature Request](https://github.com/setup-your-mac/Setup-Your-Mac/issues/new/choose) | [#swiftdialog](https://slack.com/app_redirect?channel=C01U5MXNGG6)
