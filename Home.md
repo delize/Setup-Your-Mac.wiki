@@ -63,10 +63,6 @@ But Leslie didn’t stop there: Many variables — but not all — can be modifi
 
 Please use the navigation to the right to get started.
 
-# Resources
-
-Historical documentation is available at [https://snelson.us/sym](https://snelson.us/sym).
-
 # Contributors
 
 Thanks to all our [contributors](https://github.com/setup-your-mac/Setup-Your-Mac/blob/1.14.0/CONTRIBUTORS.md) and especially the `sym-devs` …
