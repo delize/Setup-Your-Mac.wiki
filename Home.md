@@ -10,7 +10,7 @@ Apple’s [Automated Device Enrollment](https://support.apple.com/en-gb/HT204142
 
 |[![Setup Your Mac (1.14.0) screencast (01:51; no audio; edited for time)](https://i.vimeocdn.com/video/1792983382-e1efcb5a41304466b14f8278e32319d08e92059c80093872c574e8f5172e1176-d?mw=1100&mh=620)](https://vimeo.com/909473114 "Setup Your Mac (1.14.0) screencast (01:51; no audio; edited for time)")|
 |---|
-|Setup Your Mac (1.14.0) screencast (01:51; no audio; edited for time)|
+|**Setup Your Mac (1.14.0)** screencast (01:51; no audio; edited for time)|
 
 # Getting Started
 
