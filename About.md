@@ -53,7 +53,7 @@ Setup Your Mac is a [3,000 plus line Bash script](https://github.com/setup-your-
 
 Some recent heavy-lifting has been provided by Bart himself, for which I’m personally grateful.
 
-While we prompt users to initiate Setup Your Mac via Self Service, you can have Setup Your Mac execute automatically immediately after enrollment via a [PreStage Enrollment package](https://techitout.xyz/2023/05/09/automated-device-enrollment-and-setup-your-mac-version-1-10-0/) (and thanks to Andrew Clark for documenting his approach for using Setup Your Mac with Jamf Pro enrollmentComplete trigger.)
+While we prompt users to initiate Setup Your Mac via Self Service, you can have Setup Your Mac execute automatically immediately after enrollment via a [PreStage Enrollment package](https://techitout.xyz/2023/05/09/automated-device-enrollment-and-setup-your-mac-version-1-10-0/) (and thanks to Andrew Clark for documenting his approach for using Setup Your Mac with Jamf Pro [`enrollmentComplete`](https://macadmin.drtaru.xyz/setup-your-mac-using-enrollmentcomplete/) trigger.)
 
 Users are presented with an estimated duration of the entire process — based on their current Internet connection and users can see detailed information on the progress of application installations, including if there are any failures.
 
