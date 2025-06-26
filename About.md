@@ -2,7 +2,7 @@
 
 Let’s level-set with a few about slides …
 
-|[![Setup Your Mac with SYM-Helper: About (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)](https://github.com/user-attachments/assets/579be25e-fdd9-4480-bb42-4442dba014ae)](https://player.vimeo.com/video/898117682#t=1m18s&end=5m51s "Setup Your Mac with SYM-Helper: About (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)")|
+|[![Setup Your Mac with SYM-Helper: About (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)](assets/about/screenshots/setup-your-mac-about-video.png)](https://player.vimeo.com/video/898117682#t=1m18s&end=5m51s "Setup Your Mac with SYM-Helper: About (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)")|
 |---|
 |**Setup Your Mac with SYM-Helper: About** (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)|
 
@@ -18,7 +18,7 @@ Bart Reardon has provided the Mac Admin community [swiftDialog](https://github.c
 ```
 dialog --icon /Library/Application\ Support/Dialog/Dialog.app --title "About swiftDialog" --message "**An open source admin utility app for macOS 12+**  \n\nWritten in SwiftUI, swiftDialog displays the content to your users in a modern UI with support for markdown, images, videos and much more …  \n\n\![Sun](https://pngimg.com/uploads/sun/sun_PNG13449.png)\![Moon](https://cdn-icons-png.flaticon.com/256/4445/4445942.png)" --height 500 --infotext
 ```
-![Screenshot 2025-05-25 at 6 08 14 AM](https://github.com/user-attachments/assets/9227eaff-a81f-46bd-a66e-45d3ae271323)
+![Screenshot 2025-05-25 at 6 08 14 AM](assets/about/screenshots/swiftdialog-example-screenshot.png)
 
 While Bart is fond of saying that swfitDialog itself has “[no brains](https://youtu.be/OcMB_9w3Q5Q?si=mvvGRXv0p1DrxX0l&t=221),” swiftDialog can return various values from user input, on which your script can act and continue processing.
 
