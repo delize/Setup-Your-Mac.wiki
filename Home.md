@@ -32,7 +32,6 @@ Please use the navigation to the right to get started.
 - **[Best Practices](10.-Best-Practices.md)** - Security, performance, and operational guidelines
 
 ### Implementation Guides
-- **[Setup Your Mac Overview](03.-Setup-Your-Mac.md)** - Main documentation and script architecture
-- **[Under-the-Hood Analysis](05.-Setup-Your-Mac-Under-the-Hood.md)** - Technical deep dive and implementation details
+- **[Setup Your Mac Overview](03.-Setup-Your-Mac.md)** - Comprehensive documentation, script architecture, and technical implementation details
 - **[Policy Validation Methods](07.-Setup-Your-Mac-Validation.md)** - Local vs Remote validation strategies
 - **[Upgrading SYM](06.-Upgrading-SYM.md)** - Version upgrade procedures and considerations
