@@ -6,12 +6,10 @@ Let’s level-set with a few about slides …
 |---|
 |**Setup Your Mac with SYM-Helper: About** (04:33); Music: Bensound.com/royalty-free-music (License code: SL9XDAB28DEXQSON)|
 
-<details>
-<summary>
-
 ## swiftDialog
 
-</summary>
+<details>
+<summary>Click to expand</summary>
 
 Bart Reardon has provided the Mac Admin community [swiftDialog](https://github.com/swiftDialog/swiftDialog/wiki), an open-source utility written in SwiftUI — which requires macOS Monterey 12, or later — that displays a popup dialog which can include content-rich messages for your end-users.
 
@@ -42,12 +40,10 @@ dialog --help title
 ```
 </details>
 
-<details>
-<summary>
-
 ## Setup Your Mac
 
-</summary>
+<details>
+<summary>Click to expand</summary>
 
 Setup Your Mac is a [3,000 plus line Bash script](https://github.com/setup-your-mac/Setup-Your-Mac/blob/main/Setup-Your-Mac-via-Dialog.bash) which was originally inspired by [Adam’s code](https://github.com/acodega/dialog-scripts/blob/main/MDMAppsDeploy.sh) and then [James’ code](https://github.com/smithjw/swiftEnrolment), on which it still relies.
 
@@ -79,12 +75,10 @@ timestamp=$( date '+%Y-%m-%d-%H%M%S' ) ; curl -o ~/Downloads/Setup-Your-Mac-via-
 
 </details>
 
-<details>
-<summary>
-
 ## SYM-Helper
 
-</summary>
+<details>
+<summary>Click to expand</summary>
 
 ![SYM-Helper](https://raw.githubusercontent.com/setup-your-mac/Setup-Your-Mac/refs/heads/main/images/SYM-Helper-1.2.0-Hero.png)
 
