@@ -27,11 +27,11 @@ Please use the navigation to the right to get started.
 - **[Deployment Methods](04.-Deployment-Methods.md)** - Various approaches for deploying Setup Your Mac
 
 ### Technical Documentation
-- **[Configuration Guide](08.-Configuration-Guide.md)** - Complete setup guide from basic parameters to advanced organizational integration
-- **[Developer Reference](09.-Developer-Reference.md)** - Functions, troubleshooting, and technical implementation details
-- **[Best Practices](10.-Best-Practices.md)** - Security, performance, and operational guidelines
+- **[Configuration Guide](07.-Configuration-Guide.md)** - Complete setup guide from basic parameters to advanced organizational integration
+- **[Developer Reference](08.-Developer-Reference.md)** - Functions, troubleshooting, and technical implementation details
+- **[Best Practices](09.-Best-Practices.md)** - Security, performance, and operational guidelines
 
 ### Implementation Guides
 - **[Setup Your Mac Overview](03.-Setup-Your-Mac.md)** - Comprehensive documentation, script architecture, and technical implementation details
-- **[Policy Validation Methods](07.-Setup-Your-Mac-Validation.md)** - Local vs Remote validation strategies
-- **[Upgrading SYM](06.-Upgrading-SYM.md)** - Version upgrade procedures and considerations
+- **[Policy Validation Methods](06.-Setup-Your-Mac-Validation.md)** - Local vs Remote validation strategies
+- **[Upgrading SYM](05.-Upgrading-SYM.md)** - Version upgrade procedures and considerations
