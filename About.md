@@ -8,8 +8,6 @@ Let’s level-set with a few about slides …
 
 ## swiftDialog
 
-<details>
-<summary>Click to expand</summary>
 
 Bart Reardon has provided the Mac Admin community [swiftDialog](https://github.com/swiftDialog/swiftDialog/wiki), an open-source utility written in SwiftUI — which requires macOS Monterey 12, or later — that displays a popup dialog which can include content-rich messages for your end-users.
 
@@ -38,12 +36,9 @@ dialog --help title
         Default Title is "An Important Message"
         Use keyword "none" to disable the title area entirely
 ```
-</details>
 
 ## Setup Your Mac
 
-<details>
-<summary>Click to expand</summary>
 
 Setup Your Mac is a [3,000 plus line Bash script](https://github.com/setup-your-mac/Setup-Your-Mac/blob/main/Setup-Your-Mac-via-Dialog.bash) which was originally inspired by [Adam’s code](https://github.com/acodega/dialog-scripts/blob/main/MDMAppsDeploy.sh) and then [James’ code](https://github.com/smithjw/swiftEnrolment), on which it still relies.
 
@@ -58,7 +53,6 @@ Users are presented with an estimated duration of the entire process — based o
 |Setup Your Mac (1.14.0) screencast (01:51; no audio; edited for time)|
 
 
-<details>
 <summary>
 
 ### Test-drive
@@ -71,14 +65,10 @@ If you'd like to immediately test-drive SYM, the following one-liner will downlo
 timestamp=$( date '+%Y-%m-%d-%H%M%S' ) ; curl -o ~/Downloads/Setup-Your-Mac-via-Dialog-$timestamp.bash https://raw.githubusercontent.com/setup-your-mac/Setup-Your-Mac/main/Setup-Your-Mac-via-Dialog.bash ; sudo bash ~/Downloads/Setup-Your-Mac-via-Dialog-$timestamp.bash
 ```
 
-</details>
 
-</details>
 
 ## SYM-Helper
 
-<details>
-<summary>Click to expand</summary>
 
 ![SYM-Helper](assets/sym-helper/SYM-Helper-1.2.0-Hero.png)
 
@@ -91,4 +81,3 @@ SYM-Helper makes it a breeze to customize which fields initially display, so you
 But Leslie didn’t stop there: Many variables — but not all — can be modified or toggled in SYM-Helper.
 
 </p>
-</details>
