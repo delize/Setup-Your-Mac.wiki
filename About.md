@@ -80,7 +80,7 @@ timestamp=$( date '+%Y-%m-%d-%H%M%S' ) ; curl -o ~/Downloads/Setup-Your-Mac-via-
 <details>
 <summary>Click to expand</summary>
 
-![SYM-Helper](https://raw.githubusercontent.com/setup-your-mac/Setup-Your-Mac/refs/heads/main/images/SYM-Helper-1.2.0-Hero.png)
+![SYM-Helper](assets/sym-helper/SYM-Helper-1.2.0-Hero.png)
 
 [Leslie Helou](https://github.com/BIG-RAT) has outdone himself yet again with SYM-Helper.
 
